@@ -14,7 +14,7 @@
         "scan-translations": "pnpx jest ./tests/i18nScan.test.js"
     },
     "dependencies": {
-        "@babel/runtime": "7.27.1",
+        "@babel/runtime": "7.27.3",
         "@sentry/browser": "8.42.0",
         "@stremio/stremio-colors": "5.2.0",
         "@stremio/stremio-core-web": "0.56.4",
@@ -79,7 +79,7 @@
         "typescript-eslint": "^8.17.0",
         "webpack": "5.104.1",
         "webpack-cli": "5.1.4",
-        "webpack-dev-server": "^5.2.4",
+        "webpack-dev-server": "^5.2.5",
         "workbox-webpack-plugin": "^7.3.0"
     }
 }
